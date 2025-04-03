@@ -26,7 +26,7 @@ kode språk jeg kan:
 <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" width="50px" /><img src="https://github.com/devicons/devicon/blob/master/icons/typescript/typescript-original.svg" width="50px"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" width="50px"/><img src="https://github.com/devicons/devicon/blob/master/icons/csharp/csharp-original.svg" width="50px"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/json/json-original.svg" width="50px"/><img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg" width="50px"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/discordjs/discordjs-original.svg" width="50px"/><img src="https://github.com/devicons/devicon/blob/master/icons/eslint/eslint-original.svg" width="50px"/>
+<img src="https://github.com/devicons/devicon/blob/master/icons/discordjs/discordjs-original.svg" width="50px"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" width="50px"/><img src="https://github.com/devicons/devicon/blob/master/icons/markdown/markdown-original.svg" width="50px"/>
 <img src="https://github.com/devicons/devicon/blob/master/icons/kotlin/kotlin-original.svg" width="50px"/><img src="https://github.com/devicons/devicon/blob/master/icons/mysql/mysql-original.svg" width="50px"/>
 
@@ -62,4 +62,4 @@ Nå meg på: <br>
 <br>
 
   ![Leah's GitHub stats](https://github-readme-stats.vercel.app/api?username=LeahJKH&show_icons=true&theme=synthwave)
-  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LeahJKH&layout=compact&theme=synthwave&Langs_count=10)
+  ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=LeahJKH&hide_progress=true&theme=synthwave&Langs_count=10)
