@@ -8,7 +8,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=C77DFF&center=true&vCenter=true&width=560&lines=Certified+IT+developer+(fagprøve+bestått+2026);Frontend+developer+at+Nordev;Mentor+at+Jobloop;Open+to+full-time+%C2%B7+remote+or+Norway)](https://github.com/LeahJKH)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-leahjkh.github.io-C77DFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://leahjkh.github.io/Portifolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-leahjkh.github.io-C77DFF?style=for-the-badge&logo=githubpages&logoColor=white)](https://leahjkh.github.io/Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Leah%20Johansen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leah-yoimiya-johansen-b1379b2a0/)
 [![Email](https://img.shields.io/badge/Email-jobbjohansen%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jobbjohansen@gmail.com)
 
@@ -66,7 +66,7 @@ I build things for the web, from the Next.js interface to the API and the SQL Se
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🌐 [**Portfolio**](https://github.com/LeahJKH/Portifolio) · [live](https://leahjkh.github.io/Portifolio/) | My personal site with project carousel and timeline | HTML, CSS, JavaScript |
+| 🌐 [**Portfolio**](https://github.com/LeahJKH/Portfolio) · [live](https://leahjkh.github.io/Portfolio/) | My personal site with project carousel and timeline | HTML, CSS, JavaScript |
 | 🔌 [**MikuApi**](https://github.com/LeahJKH/MikuApi) · [live](https://miku-api.vercel.app) | A public REST API I built and deployed | Node.js, Express, Vercel |
 | 🛒 [**Mock webshop**](https://github.com/LeahJKH/mock-webshop) · [live](https://leahjkh.github.io/mock-webshop/) | Webshop front end | React, JavaScript |
 | 🃏 [**Spider Solitaire**](https://github.com/LeahJKH/spider-solitare) · [live](https://leahjkh.github.io/spider-solitare/) | Spider Solitaire card game in the browser | JavaScript |
@@ -101,6 +101,6 @@ I build things for the web, from the Next.js interface to the API and the SQL Se
 <div align="center">
 
 **Let's build something good together.** 💜<br>
-[Portfolio](https://leahjkh.github.io/Portifolio/) · [LinkedIn](https://www.linkedin.com/in/leah-yoimiya-johansen-b1379b2a0/) · [Email](mailto:jobbjohansen@gmail.com)
+[Portfolio](https://leahjkh.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/leah-yoimiya-johansen-b1379b2a0/) · [Email](mailto:jobbjohansen@gmail.com)
 
 </div>
